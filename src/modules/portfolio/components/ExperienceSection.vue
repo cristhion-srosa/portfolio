@@ -33,11 +33,29 @@ const { t } = useI18n();
             </a>
           </h3>
           <p class="timeline-item__summary">{{ item.summary }}</p>
-          <ul>
+          <ul v-if="item.highlights.length">
             <li v-for="highlight in item.highlights" :key="highlight">
               {{ highlight }}
             </li>
           </ul>
+          <div
+            v-for="product in item.products"
+            :key="product.name"
+            class="timeline-product"
+          >
+            <p class="timeline-product__period">{{ product.period }}</p>
+            <h4>
+              <a :href="product.url" target="_blank" rel="noreferrer">
+                {{ product.name }} <ArrowIcon />
+              </a>
+            </h4>
+            <p class="timeline-item__summary">{{ product.summary }}</p>
+            <ul>
+              <li v-for="highlight in product.highlights" :key="highlight">
+                {{ highlight }}
+              </li>
+            </ul>
+          </div>
         </div>
       </article>
     </div>

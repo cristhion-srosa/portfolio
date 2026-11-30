@@ -9,6 +9,15 @@ interface Experience {
   location: string;
   summary: string;
   highlights: string[];
+  products?: ExperienceProduct[];
+  url: string;
+}
+
+interface ExperienceProduct {
+  name: string;
+  period: string;
+  summary: string;
+  highlights: string[];
   url: string;
 }
 

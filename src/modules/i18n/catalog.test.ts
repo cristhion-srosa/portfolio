@@ -42,7 +42,7 @@ describe("translation catalog", () => {
     expect(portuguese.nav.experience).toBe("Experiência");
     expect(portuguese.about.educationLabel).toBe("Formação");
     expect(spanish.contact.whatsapp).toBe("Escribime por WhatsApp");
-    expect(spanish.experience.items[3]?.highlights.join(" ")).toContain(
+    expect(spanish.experience.items[2]?.highlights.join(" ")).toContain(
       "relevamiento",
     );
   });
