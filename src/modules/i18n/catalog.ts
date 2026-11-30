@@ -7,7 +7,8 @@ const shared = {
     migrator: "https://github.com/cristhion-srosa/db-migrator",
   },
   experienceLinks: {
-    upsurge: "https://upsurge.com.br/",
+    upag: "https://upag.io/",
+    trackup: "https://trackup.me/",
     minhaVisita: "https://minhavisita.app/",
     scopi: "https://scopi.com.br/",
   },
@@ -129,20 +130,35 @@ export const translations: Record<Locale, Translation> = {
         "Startup teams taught me to own the problem, challenge assumptions, and ship the fix.",
       items: [
         {
-          company: "Upsurge",
-          role: "Full-stack Software Engineer",
+          company: "Upag",
+          role: "Full-stack Software Engineer · Upsurge",
           period: "Jul 2026 — Present",
           location: "Igrejinha, Brazil · Hybrid",
           summary:
-            "Building Upag, a Brazilian fintech and payment gateway, and Trackup, a conversion tracking and attribution platform.",
+            "Brazilian fintech and payment gateway: digital account, banking app, and billing by Pix, boleto, card, and subscriptions through an API.",
           highlights: [
-            "Built Upag's core Pix instant payment flows and most of its recurring billing: refunds, fraud disputes, idempotent transfers, coupons, hosted invoices, and the customer billing portal.",
-            "Created the MCP servers for both products: an OAuth 2.1 authorization server connects Upag to Claude.ai and ChatGPT, and Trackup exposes hundreds of tools generated from its OpenAPI contract.",
-            "Cut CI from 12–15 minutes to 3 by moving the tests to Testcontainers and restructuring the pipeline.",
+            "Built the core Pix instant payment flows: refunds, fraud disputes, key portability, transaction PIN, beneficiaries, and idempotent transfers.",
+            "Developed most of the recurring billing: subscription coupons, fixed-amount payment links, hosted invoices, the customer billing portal, and automatic retries of declined charges.",
+            "Created the MCP server and the OAuth 2.1 authorization server that connects it to Claude.ai and ChatGPT.",
             "Delivered boleto payments and electronic invoicing end to end, with webhooks and automatic reconciliation.",
-            "Extended Trackup's e-commerce integrations, which cover more than 30 platforms, with Shopify and Nuvemshop, among others.",
+            "Cut CI from 12–15 minutes to 3 by moving the tests to Testcontainers and restructuring the pipeline.",
           ],
-          url: shared.experienceLinks.upsurge,
+          url: shared.experienceLinks.upag,
+        },
+        {
+          company: "Trackup",
+          role: "Full-stack Software Engineer · Upsurge",
+          period: "Oct 2026 — Present",
+          location: "Igrejinha, Brazil · Hybrid",
+          summary:
+            "Conversion tracking and attribution platform with a page builder and a traffic filter.",
+          highlights: [
+            "Extended the e-commerce integrations, which cover more than 30 platforms, with Shopify and Nuvemshop, among others.",
+            "Created the MCP server, with hundreds of tools generated from the OpenAPI contract, which agents use to build dashboards and publish pages.",
+            "Added team-level API keys with permissions, project scope, and a request log.",
+            "Brought TikTok Ads and Kwai Ads into the ads manager and shipped per-project attribution, editable dashboards, and A/B test reports.",
+          ],
+          url: shared.experienceLinks.trackup,
         },
         {
           company: "Minha Visita",
@@ -387,20 +403,35 @@ export const translations: Record<Locale, Translation> = {
         "Trabalhar em startups me ensinou a assumir a responsabilidade pelo problema, questionar premissas e entregar a solução.",
       items: [
         {
-          company: "Upsurge",
-          role: "Engenheiro de Software Full-stack",
+          company: "Upag",
+          role: "Engenheiro de Software Full-stack · Upsurge",
           period: "Jul 2026 — Atual",
           location: "Igrejinha, Brasil · Híbrido",
           summary:
-            "Desenvolvo a Upag, fintech e gateway de pagamentos, e o Trackup, plataforma de rastreamento e atribuição de conversões.",
+            "Fintech e gateway de pagamentos: conta digital, app bancário e cobrança por Pix, boleto, cartão e assinaturas via API.",
           highlights: [
-            "Construí os fluxos centrais de Pix da Upag e a maior parte da cobrança recorrente: devoluções, disputas MED, transferências idempotentes, cupons, fatura hospedada e o portal de cobrança do cliente.",
-            "Criei os servidores MCP dos dois produtos: um servidor de autorização OAuth 2.1 conecta a Upag ao Claude.ai e ao ChatGPT, e o Trackup expõe centenas de tools geradas do seu contrato OpenAPI.",
-            "Reduzi o CI de 12–15 minutos para 3 ao migrar os testes para Testcontainers e reestruturar o pipeline.",
+            "Construí os fluxos centrais de Pix: devolução, disputas MED, portabilidade de chaves, PIN transacional, favorecidos e transferências idempotentes.",
+            "Desenvolvi a maior parte da cobrança recorrente: cupons em assinaturas, links de pagamento de valor fixo, fatura hospedada, portal de cobrança do cliente e retentativas automáticas de cobranças recusadas.",
+            "Criei o servidor MCP e o servidor de autorização OAuth 2.1 que o conecta ao Claude.ai e ao ChatGPT.",
             "Entreguei o pagamento de boletos e a emissão de notas fiscais de ponta a ponta, com webhooks e conciliação automática.",
-            "Ampliei as integrações de e-commerce do Trackup, que cobre mais de 30 plataformas, com Shopify e Nuvemshop, entre outras.",
+            "Reduzi o CI de 12–15 minutos para 3 ao migrar os testes para Testcontainers e reestruturar o pipeline.",
           ],
-          url: shared.experienceLinks.upsurge,
+          url: shared.experienceLinks.upag,
+        },
+        {
+          company: "Trackup",
+          role: "Engenheiro de Software Full-stack · Upsurge",
+          period: "Out 2026 — Atual",
+          location: "Igrejinha, Brasil · Híbrido",
+          summary:
+            "Plataforma de rastreamento e atribuição de conversões, com page builder e filtro de tráfego.",
+          highlights: [
+            "Ampliei as integrações de e-commerce, que cobrem mais de 30 plataformas, com Shopify e Nuvemshop, entre outras.",
+            "Criei o servidor MCP, com centenas de tools geradas do contrato OpenAPI, com o qual agentes montam dashboards e publicam páginas.",
+            "Adicionei chaves de API por time, com permissões, escopo de projetos e log de requisições.",
+            "Incluí TikTok Ads e Kwai Ads no gerenciador de anúncios e entreguei atribuição por projeto, dashboards editáveis e relatórios de teste A/B.",
+          ],
+          url: shared.experienceLinks.trackup,
         },
         {
           company: "Minha Visita",
@@ -645,20 +676,35 @@ export const translations: Record<Locale, Translation> = {
         "Trabajar en startups me enseñó a hacerme cargo del problema, cuestionar supuestos y entregar la solución.",
       items: [
         {
-          company: "Upsurge",
-          role: "Ingeniero de Software Full-stack",
+          company: "Upag",
+          role: "Ingeniero de Software Full-stack · Upsurge",
           period: "Jul 2026 — Actualidad",
           location: "Igrejinha, Brasil · Híbrido",
           summary:
-            "Desarrollo Upag, fintech y gateway de pagos de Brasil, y Trackup, plataforma de seguimiento y atribución de conversiones.",
+            "Fintech y gateway de pagos de Brasil: cuenta digital, app bancaria y cobro por Pix, boleto, tarjeta y suscripciones vía API.",
           highlights: [
-            "Construí los flujos centrales de Pix (pagos instantáneos) de Upag y la mayor parte del cobro recurrente: devoluciones, disputas por fraude, transferencias idempotentes, cupones, factura alojada y el portal de cobro del cliente.",
-            "Creé los servidores MCP de los dos productos: un servidor de autorización OAuth 2.1 conecta Upag con Claude.ai y ChatGPT, y Trackup expone cientos de tools generadas de su contrato OpenAPI.",
-            "Reduje el CI de 12–15 minutos a 3 al migrar los tests a Testcontainers y reestructurar el pipeline.",
+            "Construí los flujos centrales de Pix (pagos instantáneos): devolución, disputas por fraude, portabilidad de claves, PIN transaccional, beneficiarios y transferencias idempotentes.",
+            "Desarrollé la mayor parte del cobro recurrente: cupones en suscripciones, links de pago de monto fijo, factura alojada, portal de cobro del cliente y reintentos automáticos de cobros rechazados.",
+            "Creé el servidor MCP y el servidor de autorización OAuth 2.1 que lo conecta con Claude.ai y ChatGPT.",
             "Entregué el pago de boletos y la facturación electrónica de punta a punta, con webhooks y conciliación automática.",
-            "Amplié las integraciones de e-commerce de Trackup, que cubre más de 30 plataformas, con Shopify y Tiendanube, entre otras.",
+            "Reduje el CI de 12–15 minutos a 3 al migrar los tests a Testcontainers y reestructurar el pipeline.",
           ],
-          url: shared.experienceLinks.upsurge,
+          url: shared.experienceLinks.upag,
+        },
+        {
+          company: "Trackup",
+          role: "Ingeniero de Software Full-stack · Upsurge",
+          period: "Oct 2026 — Actualidad",
+          location: "Igrejinha, Brasil · Híbrido",
+          summary:
+            "Plataforma de seguimiento y atribución de conversiones, con page builder y filtro de tráfico.",
+          highlights: [
+            "Amplié las integraciones de e-commerce, que cubren más de 30 plataformas, con Shopify y Tiendanube, entre otras.",
+            "Creé el servidor MCP, con cientos de tools generadas del contrato OpenAPI, con el que los agentes arman dashboards y publican páginas.",
+            "Agregué claves de API por equipo, con permisos, alcance de proyectos y log de requests.",
+            "Sumé TikTok Ads y Kwai Ads al administrador de anuncios y entregué atribución por proyecto, dashboards editables y reportes de test A/B.",
+          ],
+          url: shared.experienceLinks.trackup,
         },
         {
           company: "Minha Visita",
