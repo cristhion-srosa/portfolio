@@ -155,7 +155,7 @@ export const translations: Record<Locale, Translation> = {
             },
             {
               name: "Trackup",
-              period: "Oct 2026 — Present",
+              period: "Jul 2026 — Present",
               summary:
                 "Conversion tracking and attribution platform with a page builder and a traffic filter.",
               highlights: [
@@ -436,7 +436,7 @@ export const translations: Record<Locale, Translation> = {
             },
             {
               name: "Trackup",
-              period: "Out 2026 — Atual",
+              period: "Jul 2026 — Atual",
               summary:
                 "Plataforma de rastreamento e atribuição de conversões, com page builder e filtro de tráfego.",
               highlights: [
@@ -717,7 +717,7 @@ export const translations: Record<Locale, Translation> = {
             },
             {
               name: "Trackup",
-              period: "Oct 2026 — Actualidad",
+              period: "Jul 2026 — Actualidad",
               summary:
                 "Plataforma de seguimiento y atribución de conversiones, con page builder y filtro de tráfico.",
               highlights: [
