@@ -28,7 +28,7 @@ const { t } = useI18n();
     <div class="hero__visual">
       <div class="portrait-frame">
         <img :src="portrait" :alt="t.hero.photoAlt" />
-        <span class="portrait-frame__tag">FULL-STACK / 2026</span>
+        <span class="portrait-frame__tag">BACKEND / 2026</span>
       </div>
       <p class="hero__location">{{ t.hero.location }}</p>
     </div>

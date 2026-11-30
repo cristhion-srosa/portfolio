@@ -7,6 +7,7 @@ const shared = {
     migrator: "https://github.com/cristhion-srosa/db-migrator",
   },
   experienceLinks: {
+    upsurge: "https://upsurge.com.br/",
     minhaVisita: "https://minhavisita.app/",
     scopi: "https://scopi.com.br/",
   },
@@ -15,9 +16,9 @@ const shared = {
 export const translations: Record<Locale, Translation> = {
   "en-US": {
     meta: {
-      title: "Cristhion Rosa | Full-stack Software Engineer",
+      title: "Cristhion Rosa | Software Engineer (Backend, Payments)",
       description:
-        "Full-stack engineer building reliable web, mobile, and API-driven products.",
+        "Software engineer building reliable payment systems, APIs, and web products.",
     },
     nav: {
       work: "Selected work",
@@ -34,7 +35,7 @@ export const translations: Record<Locale, Translation> = {
     },
     hero: {
       status: "Available for international opportunities",
-      role: "Full-stack software engineer",
+      role: "Software engineer · backend & payments",
       intro:
         "I build business-critical products where speed cannot compromise reliability, security, or clean architecture.",
       cta: "Download resume",
@@ -128,12 +129,28 @@ export const translations: Record<Locale, Translation> = {
         "Startup teams taught me to own the problem, challenge assumptions, and ship the fix.",
       items: [
         {
+          company: "Upsurge",
+          role: "Full-stack Software Engineer",
+          period: "Jul 2026 — Present",
+          location: "Igrejinha, Brazil · Hybrid",
+          summary:
+            "Building Upag, a Brazilian fintech and payment gateway, and Trackup, a conversion tracking and attribution platform.",
+          highlights: [
+            "Built Upag's core Pix instant payment flows and most of its recurring billing: refunds, fraud disputes, idempotent transfers, coupons, hosted invoices, and the customer billing portal.",
+            "Created the MCP servers for both products: an OAuth 2.1 authorization server connects Upag to Claude.ai and ChatGPT, and Trackup exposes hundreds of tools generated from its OpenAPI contract.",
+            "Cut CI from 12–15 minutes to 3 by moving the tests to Testcontainers and restructuring the pipeline.",
+            "Delivered boleto payments and electronic invoicing end to end, with webhooks and automatic reconciliation.",
+            "Extended Trackup's e-commerce integrations, which cover more than 30 platforms, with Shopify and Nuvemshop, among others.",
+          ],
+          url: shared.experienceLinks.upsurge,
+        },
+        {
           company: "Minha Visita",
           role: "Full-stack Software Engineer",
-          period: "Nov 2024 — Present",
+          period: "Nov 2024 — Jul 2026",
           location: "Novo Hamburgo, Brazil · Hybrid",
           summary:
-            "Building customer-facing APIs and evolving backend architecture for an external team management platform.",
+            "Built customer-facing APIs and evolved the backend architecture of an external team management platform.",
           highlights: [
             "Reduced average GraphQL query latency by about 85% using request caching and microtask-based batching.",
             "Cut CI time by about 59% by creating a Vitest E2E suite and migrating unit tests from Jest.",
@@ -181,11 +198,20 @@ export const translations: Record<Locale, Translation> = {
             "PHP",
             "GraphQL",
             "REST APIs",
+            "Bun",
+            "OAuth 2.1",
           ],
         },
         {
           label: "Data",
-          items: ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
+          items: [
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Firebase",
+            "Redis",
+            "Drizzle ORM",
+          ],
         },
         {
           label: "Frontend & mobile",
@@ -200,7 +226,7 @@ export const translations: Record<Locale, Translation> = {
         },
         {
           label: "Cloud & delivery",
-          items: ["Docker", "CI/CD", "AWS", "Azure", "Git"],
+          items: ["Docker", "CI/CD", "GitHub Actions", "AWS", "Azure", "Git"],
         },
         {
           label: "Quality",
@@ -210,6 +236,7 @@ export const translations: Record<Locale, Translation> = {
             "Unit testing",
             "Integration testing",
             "E2E testing",
+            "Testcontainers",
             "Code review",
           ],
         },
@@ -223,13 +250,14 @@ export const translations: Record<Locale, Translation> = {
             "Agile",
             "Scrum",
             "LLM integration",
+            "MCP servers",
             "Agentic coding",
           ],
         },
       ],
       educationLabel: "Education",
       education:
-        "Internet Systems, Unisinos · Expected 2026 · Average above 90%",
+        "Internet Systems, Unisinos · Expected 2027 · Average above 90%",
     },
     contact: {
       index: "04",
@@ -243,9 +271,9 @@ export const translations: Record<Locale, Translation> = {
   },
   "pt-BR": {
     meta: {
-      title: "Cristhion Rosa | Engenheiro de Software Full-stack",
+      title: "Cristhion Rosa | Engenheiro de Software (Backend, Pagamentos)",
       description:
-        "Engenheiro full-stack que desenvolve produtos web, mobile e APIs confiáveis.",
+        "Engenheiro de software que desenvolve sistemas de pagamento, APIs e produtos web confiáveis.",
     },
     nav: {
       work: "Projetos",
@@ -262,7 +290,7 @@ export const translations: Record<Locale, Translation> = {
     },
     hero: {
       status: "Disponível para oportunidades internacionais",
-      role: "Engenheiro de software full-stack",
+      role: "Engenheiro de software · backend e pagamentos",
       intro:
         "Desenvolvo produtos essenciais para o negócio, sem abrir mão de confiabilidade, segurança e uma arquitetura bem estruturada.",
       cta: "Baixar currículo",
@@ -359,12 +387,28 @@ export const translations: Record<Locale, Translation> = {
         "Trabalhar em startups me ensinou a assumir a responsabilidade pelo problema, questionar premissas e entregar a solução.",
       items: [
         {
+          company: "Upsurge",
+          role: "Engenheiro de Software Full-stack",
+          period: "Jul 2026 — Atual",
+          location: "Igrejinha, Brasil · Híbrido",
+          summary:
+            "Desenvolvo a Upag, fintech e gateway de pagamentos, e o Trackup, plataforma de rastreamento e atribuição de conversões.",
+          highlights: [
+            "Construí os fluxos centrais de Pix da Upag e a maior parte da cobrança recorrente: devoluções, disputas MED, transferências idempotentes, cupons, fatura hospedada e o portal de cobrança do cliente.",
+            "Criei os servidores MCP dos dois produtos: um servidor de autorização OAuth 2.1 conecta a Upag ao Claude.ai e ao ChatGPT, e o Trackup expõe centenas de tools geradas do seu contrato OpenAPI.",
+            "Reduzi o CI de 12–15 minutos para 3 ao migrar os testes para Testcontainers e reestruturar o pipeline.",
+            "Entreguei o pagamento de boletos e a emissão de notas fiscais de ponta a ponta, com webhooks e conciliação automática.",
+            "Ampliei as integrações de e-commerce do Trackup, que cobre mais de 30 plataformas, com Shopify e Nuvemshop, entre outras.",
+          ],
+          url: shared.experienceLinks.upsurge,
+        },
+        {
           company: "Minha Visita",
           role: "Engenheiro de Software Full-stack",
-          period: "Nov 2024 — Atual",
+          period: "Nov 2024 — Jul 2026",
           location: "Novo Hamburgo, Brasil · Híbrido",
           summary:
-            "Desenvolvo APIs voltadas aos clientes e aprimoro a arquitetura backend de uma plataforma de gestão de equipes externas.",
+            "Desenvolvi APIs voltadas aos clientes e aprimorei a arquitetura backend de uma plataforma de gestão de equipes externas.",
           highlights: [
             "Reduzi em cerca de 85% a latência média das queries GraphQL com cache por requisição e batching via microtasks.",
             "Reduzi em cerca de 59% o tempo de CI ao criar uma suíte de testes E2E com Vitest e migrar os testes unitários do Jest.",
@@ -412,11 +456,20 @@ export const translations: Record<Locale, Translation> = {
             "PHP",
             "GraphQL",
             "APIs REST",
+            "Bun",
+            "OAuth 2.1",
           ],
         },
         {
           label: "Dados",
-          items: ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
+          items: [
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Firebase",
+            "Redis",
+            "Drizzle ORM",
+          ],
         },
         {
           label: "Frontend e mobile",
@@ -431,7 +484,7 @@ export const translations: Record<Locale, Translation> = {
         },
         {
           label: "Cloud e entrega",
-          items: ["Docker", "CI/CD", "AWS", "Azure", "Git"],
+          items: ["Docker", "CI/CD", "GitHub Actions", "AWS", "Azure", "Git"],
         },
         {
           label: "Qualidade",
@@ -441,6 +494,7 @@ export const translations: Record<Locale, Translation> = {
             "Testes unitários",
             "Testes de integração",
             "Testes E2E",
+            "Testcontainers",
             "Code review",
           ],
         },
@@ -454,13 +508,14 @@ export const translations: Record<Locale, Translation> = {
             "Agile",
             "Scrum",
             "Integração com LLMs",
+            "Servidores MCP",
             "Agentic coding",
           ],
         },
       ],
       educationLabel: "Formação",
       education:
-        "Sistemas para Internet, Unisinos · Conclusão em 2026 · Média acima de 90%",
+        "Sistemas para Internet, Unisinos · Conclusão em 2027 · Média acima de 90%",
     },
     contact: {
       index: "04",
@@ -474,9 +529,9 @@ export const translations: Record<Locale, Translation> = {
   },
   "es-AR": {
     meta: {
-      title: "Cristhion Rosa | Ingeniero de Software Full-stack",
+      title: "Cristhion Rosa | Ingeniero de Software (Backend, Pagos)",
       description:
-        "Ingeniero full-stack que desarrolla productos web, mobile y APIs confiables.",
+        "Ingeniero de software que desarrolla sistemas de pago, APIs y productos web confiables.",
     },
     nav: {
       work: "Proyectos",
@@ -493,7 +548,7 @@ export const translations: Record<Locale, Translation> = {
     },
     hero: {
       status: "Disponible para oportunidades internacionales",
-      role: "Ingeniero de software full-stack",
+      role: "Ingeniero de software · backend y pagos",
       intro:
         "Desarrollo productos esenciales para el negocio sin resignar confiabilidad, seguridad ni una arquitectura sólida.",
       cta: "Descargar CV",
@@ -590,12 +645,28 @@ export const translations: Record<Locale, Translation> = {
         "Trabajar en startups me enseñó a hacerme cargo del problema, cuestionar supuestos y entregar la solución.",
       items: [
         {
+          company: "Upsurge",
+          role: "Ingeniero de Software Full-stack",
+          period: "Jul 2026 — Actualidad",
+          location: "Igrejinha, Brasil · Híbrido",
+          summary:
+            "Desarrollo Upag, fintech y gateway de pagos de Brasil, y Trackup, plataforma de seguimiento y atribución de conversiones.",
+          highlights: [
+            "Construí los flujos centrales de Pix (pagos instantáneos) de Upag y la mayor parte del cobro recurrente: devoluciones, disputas por fraude, transferencias idempotentes, cupones, factura alojada y el portal de cobro del cliente.",
+            "Creé los servidores MCP de los dos productos: un servidor de autorización OAuth 2.1 conecta Upag con Claude.ai y ChatGPT, y Trackup expone cientos de tools generadas de su contrato OpenAPI.",
+            "Reduje el CI de 12–15 minutos a 3 al migrar los tests a Testcontainers y reestructurar el pipeline.",
+            "Entregué el pago de boletos y la facturación electrónica de punta a punta, con webhooks y conciliación automática.",
+            "Amplié las integraciones de e-commerce de Trackup, que cubre más de 30 plataformas, con Shopify y Tiendanube, entre otras.",
+          ],
+          url: shared.experienceLinks.upsurge,
+        },
+        {
           company: "Minha Visita",
           role: "Ingeniero de Software Full-stack",
-          period: "Nov 2024 — Actualidad",
+          period: "Nov 2024 — Jul 2026",
           location: "Novo Hamburgo, Brasil · Híbrido",
           summary:
-            "Desarrollo APIs para clientes y mejoro la arquitectura backend de una plataforma de gestión de equipos de campo.",
+            "Desarrollé APIs para clientes y mejoré la arquitectura backend de una plataforma de gestión de equipos de campo.",
           highlights: [
             "Reduje cerca de un 85% la latencia promedio de las queries GraphQL con caché por request y batching mediante microtasks.",
             "Reduje cerca de un 59% el tiempo de CI al crear una suite de tests E2E con Vitest y migrar los tests unitarios desde Jest.",
@@ -643,11 +714,20 @@ export const translations: Record<Locale, Translation> = {
             "PHP",
             "GraphQL",
             "APIs REST",
+            "Bun",
+            "OAuth 2.1",
           ],
         },
         {
           label: "Datos",
-          items: ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
+          items: [
+            "PostgreSQL",
+            "MySQL",
+            "MongoDB",
+            "Firebase",
+            "Redis",
+            "Drizzle ORM",
+          ],
         },
         {
           label: "Frontend y mobile",
@@ -662,7 +742,7 @@ export const translations: Record<Locale, Translation> = {
         },
         {
           label: "Cloud y entrega",
-          items: ["Docker", "CI/CD", "AWS", "Azure", "Git"],
+          items: ["Docker", "CI/CD", "GitHub Actions", "AWS", "Azure", "Git"],
         },
         {
           label: "Calidad",
@@ -672,6 +752,7 @@ export const translations: Record<Locale, Translation> = {
             "Tests unitarios",
             "Tests de integración",
             "Tests E2E",
+            "Testcontainers",
             "Code review",
           ],
         },
@@ -685,13 +766,14 @@ export const translations: Record<Locale, Translation> = {
             "Agile",
             "Scrum",
             "Integración con LLMs",
+            "Servidores MCP",
             "Agentic coding",
           ],
         },
       ],
       educationLabel: "Formación",
       education:
-        "Sistemas para Internet, Unisinos · Finalización en 2026 · Promedio superior al 90%",
+        "Sistemas para Internet, Unisinos · Finalización en 2027 · Promedio superior al 90%",
     },
     contact: {
       index: "04",
