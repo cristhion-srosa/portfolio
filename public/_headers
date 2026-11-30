@@ -1,8 +1,11 @@
 /resume.pdf
   Content-Disposition: inline; filename="Cristhion-Rosa-Resume-EN.pdf"
+  Cache-Control: public, max-age=0, must-revalidate
 
 /resume-pt-br.pdf
   Content-Disposition: inline; filename="Cristhion-Rosa-Curriculo-PT-BR.pdf"
+  Cache-Control: public, max-age=0, must-revalidate
 
 /resume-es-ar.pdf
   Content-Disposition: inline; filename="Cristhion-Rosa-CV-ES.pdf"
+  Cache-Control: public, max-age=0, must-revalidate
